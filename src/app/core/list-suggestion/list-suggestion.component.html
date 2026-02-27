@@ -1,0 +1,31 @@
+<h2>Liste des suggestions</h2>
+
+<input
+  type="text"
+  [(ngModel)]="searchText"
+  placeholder="Rechercher par titre ou catégorie"
+/>
+
+<hr />
+
+<div *ngFor="let s of filteredSuggestions()">
+
+  <h3>{{ s.title }}</h3>
+  <p>{{ s.description }}</p>
+  <p><b>Catégorie:</b> {{ s.category }}</p>
+  <p><b>Date:</b> {{ s.date | date:'dd/MM/yyyy' }}</p>
+  <p><b>Likes:</b> {{ s.nbLikes }}</p>
+  <p><b>Status:</b> {{ s.status }}</p>
+
+  <div *ngIf="s.status !== 'refusee'">
+    <button (click)="likeSuggestion(s)">👍 Like</button>
+    <button (click)="addToFavorites(s)">⭐ Ajouter aux favoris</button>
+  </div>
+
+  <hr />
+</div>
+
+<h3>Favoris</h3>
+<ul>
+  <li *ngFor="let f of favorites">{{ f.title }}</li>
+</ul>

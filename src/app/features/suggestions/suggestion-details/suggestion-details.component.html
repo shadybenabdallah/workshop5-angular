@@ -1,0 +1,37 @@
+<div class="suggestion-details" *ngIf="suggestion; else noSuggestion">
+  <div class="details-header">
+    <button (click)="backToList()" class="back-btn">← Back to List</button>
+    <button (click)="updateSuggestion()" class="update-btn">✏️ Update</button>
+  </div>
+  
+  <div class="details-content">
+    <div class="suggestion-header">
+      <h1>{{ suggestion.title }}</h1>
+      <span class="status-badge" [ngClass]="suggestion.status">{{ getStatusLabel(suggestion.status) }}</span>
+    </div>
+    
+    <div class="suggestion-meta">
+      <span class="suggestion-id">ID: #{{ suggestion.id }}</span>
+      <span class="category">{{ suggestion.category }}</span>
+      <span class="date">{{ suggestion.date | date:'dd/MM/yyyy' }}</span>
+      <span class="likes">❤️ {{ suggestion.nbLikes }}</span>
+    </div>
+    
+    <div class="suggestion-description">
+      <h3>Description</h3>
+      <p>{{ suggestion.description }}</p>
+    </div>
+    
+    <div class="suggestion-full-details">
+      <h3>Détails Complémentaires</h3>
+      <p>{{ suggestion.details }}</p>
+    </div>
+  </div>
+</div>
+
+<ng-template #noSuggestion>
+  <div class="no-suggestion">
+    <p>Suggestion not found.</p>
+    <button (click)="backToList()" class="back-btn">← Back to List</button>
+  </div>
+</ng-template>

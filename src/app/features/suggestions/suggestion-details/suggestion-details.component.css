@@ -1,0 +1,141 @@
+.suggestion-details {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  background: #7f8c8d;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #95a5a6;
+}
+
+.update-btn {
+  background: #f39c12;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.update-btn:hover {
+  background: #e67e22;
+}
+
+.details-content {
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.suggestion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.details-content h1 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 2rem;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: white;
+}
+
+.status-badge.acceptee {
+  background-color: #27ae60;
+}
+
+.status-badge.refusee {
+  background-color: #e74c3c;
+}
+
+.status-badge.en_attente {
+  background-color: #f39c12;
+}
+
+.suggestion-meta {
+  margin-bottom: 30px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.suggestion-meta span {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+.suggestion-id {
+  background: #ecf0f1;
+  color: #7f8c8d;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.category {
+  background: #3498db;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.date {
+  font-style: italic;
+}
+
+.likes {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.suggestion-description,
+.suggestion-full-details {
+  margin-bottom: 30px;
+}
+
+.suggestion-description h3,
+.suggestion-full-details h3 {
+  margin: 0 0 15px 0;
+  color: #34495e;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+}
+
+.suggestion-description p,
+.suggestion-full-details p {
+  margin: 0;
+  line-height: 1.6;
+  color: #555;
+}
+
+.no-suggestion {
+  text-align: center;
+  padding: 40px;
+  color: #7f8c8d;
+}

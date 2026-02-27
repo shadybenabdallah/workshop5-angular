@@ -1,0 +1,28 @@
+<div class="suggestion-list">
+  <h2>Suggestions List</h2>
+  
+  <button routerLink="/add-suggestion" class="btn btn-primary">
+    Ajouter Suggestion
+  </button>
+  
+  <div class="suggestion-item" *ngFor="let suggestion of suggestions">
+    <div class="suggestion-header">
+      <h3>{{ suggestion.title }}</h3>
+      <span class="status-badge" [ngClass]="suggestion.status">{{ getStatusLabel(suggestion.status) }}</span>
+    </div>
+    
+    <p>{{ suggestion.description }}</p>
+    
+    <div class="suggestion-meta">
+      <span class="category">{{ suggestion.category }}</span>
+      <span class="date">{{ suggestion.date | date:'dd/MM/yyyy' }}</span>
+      <span class="likes">❤️ {{ suggestion.nbLikes }}</span>
+    </div>
+    
+    <div class="action-buttons">
+      <button [routerLink]="['/suggestions/suggestions', suggestion.id]" class="details-btn">Details</button>
+      <button (click)="updateLikes(suggestion.id, suggestion.nbLikes)" class="like-btn">👍 Like</button>
+      <button (click)="deleteSuggestion(suggestion.id)" class="delete-btn">🗑️ Supprimer</button>
+    </div>
+  </div>
+</div>
